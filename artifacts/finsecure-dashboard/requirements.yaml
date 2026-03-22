@@ -1,0 +1,16 @@
+packages:
+  "recharts": "Required for all dashboard charts and visualizations"
+  "framer-motion": "Required for smooth page transitions and micro-interactions"
+  "clsx": "Utility for conditionally joining classNames"
+  "tailwind-merge": "Utility for merging tailwind classes safely"
+  "date-fns": "For formatting timestamps in activity feeds and charts"
+
+images:
+  - path: "artifacts/finsecure-dashboard/public/images/finsecure-logo.png"
+    description: "Minimalist, professional, enterprise geometric logo mark for a banking security product in deep navy blue on a transparent background"
+    aspect_ratio: "1:1"
+
+notes:
+  - The app uses client-side mock data for the requested 15 specific Indian banking employee personas to ensure exact matching with the design requirements.
+  - Recharts is used for all requested charts (Line, RadialBar, Radar, Bar).
+  - Wouter is used for routing as per standard stack.

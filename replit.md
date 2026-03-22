@@ -16,6 +16,20 @@ pnpm workspace monorepo using TypeScript. Each package manages its own dependenc
 - **API codegen**: Orval (from OpenAPI spec)
 - **Build**: esbuild (CJS bundle)
 
+## Artifacts
+
+### `artifacts/finsecure-dashboard` (`@workspace/finsecure-dashboard`)
+
+**FinSecure — Insider Threat Intelligence Platform** — A full 6-page enterprise banking security dashboard.
+
+- React + Vite, Tailwind CSS, shadcn/ui, recharts, framer-motion, wouter
+- Pages: Command Center, User Intelligence, Investigations, Network Graph, AI Copilot, SAR Generator
+- Light theme with navy (#1B3A6B) primary, danger (#C0392B), warning (#E67E22), success (#27AE60)
+- Mock data for 15 Indian banking employees in `src/lib/mock-data.ts`
+- Custom UI components in `src/components/ui.tsx`
+- Layout with fixed sidebar + topbar in `src/components/layout/AppLayout.tsx`
+- Served at `/` (previewPath)
+
 ## Structure
 
 ```text

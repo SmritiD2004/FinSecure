@@ -1,0 +1,190 @@
+Build a production-grade web dashboard UI for an AI-powered banking security platform called "FinSecure — Insider Threat Intelligence Platform".
+
+This is NOT a generic dashboard. It must look like a real enterprise banking product used by fraud investigators at a bank like Union Bank of India.
+
+----------------------------------------
+🎯 DESIGN STYLE (STRICT)
+----------------------------------------
+- Clean, minimal, professional (NO cyberpunk, NO neon)
+- Inspired by RBI dashboards and enterprise SaaS tools
+- Light theme only
+- Subtle shadows, soft borders, structured layout
+- Prioritize readability and data clarity
+
+----------------------------------------
+🎨 COLOR SYSTEM
+----------------------------------------
+- Background: #F8F9FA
+- Cards: #FFFFFF
+- Primary (Navy): #1B3A6B
+- Danger: #C0392B
+- Warning: #E67E22
+- Success: #27AE60
+- Text: #2C3E50
+
+----------------------------------------
+🧩 GLOBAL LAYOUT
+----------------------------------------
+- Left sidebar navigation (fixed)
+- Top header bar with:
+  - Search bar
+  - Notification icon
+  - User profile avatar
+
+Sidebar menu:
+1. Command Center
+2. User Intelligence
+3. Investigations
+4. Network Graph
+5. AI Copilot
+6. SAR Generator
+
+----------------------------------------
+📊 PAGE 1: COMMAND CENTER
+----------------------------------------
+Show overview of system risk.
+
+Components:
+- 4 KPI Cards:
+  - Total Users Monitored
+  - Active Alerts
+  - High Risk Users
+  - Resolved Cases
+
+- Line Chart:
+  "System Risk Evolution (Last 24 Hours)"
+
+- Gauge / Circular Chart:
+  "Global Risk Index (0–100)"
+
+- Live Activity Feed (right side):
+  - "User logged in at unusual time"
+  - "High data download detected"
+  - Clean, minimal list format
+
+----------------------------------------
+👤 PAGE 2: USER INTELLIGENCE
+----------------------------------------
+Main table with columns:
+- Name
+- Department
+- Role
+- Cohort Cluster
+- Risk Score (colored badge)
+- Intent (Normal / Suspicious / Malicious)
+- Recommended Action
+
+On row click → open modal:
+
+User Profile Modal includes:
+- Risk Score (large, highlighted)
+- Intent Classification
+- Time-to-Threat prediction ("Likely in 3 days")
+
+- Charts:
+  - 30-day risk trend (line chart)
+  - Behavior radar chart
+  - SHAP explanation (bar chart: top 3 factors)
+
+- Section:
+  "Why flagged?"
+  Example:
+  - Login at 2AM (23x above baseline)
+  - Accessed 14 systems (usual: 3)
+  - Data download 4.2GB (usual: 180MB)
+
+----------------------------------------
+📁 PAGE 3: INVESTIGATIONS
+----------------------------------------
+Case management UI.
+
+- Table or Kanban:
+  Columns:
+  - Open
+  - In Progress
+  - Confirmed
+  - Dismissed
+
+Each case card shows:
+- User name
+- Risk score
+- Short reason
+
+Case Detail View:
+- Full timeline:
+  Day 1 → Day 10 events
+- Evidence list
+- Recommended action buttons:
+  - Monitor
+  - Restrict Access
+  - Escalate
+  - Confirm Fraud
+
+----------------------------------------
+🕸 PAGE 4: NETWORK GRAPH
+----------------------------------------
+- Graph visualization (clean white background)
+- Nodes = users
+- Node size = risk score
+- Node color:
+  - Green (Normal)
+  - Orange (Suspicious)
+  - Red (Malicious)
+
+- Edges = relationships
+
+Include:
+- Timeline slider at bottom
+- Ability to simulate graph evolution over time
+
+On node click:
+→ show mini user card
+
+----------------------------------------
+🤖 PAGE 5: AI COPILOT
+----------------------------------------
+- Chat interface like ChatGPT / Claude
+- Clean message bubbles
+- Input box at bottom
+
+Preloaded prompts:
+- "Why is this user flagged?"
+- "Show strongest evidence"
+- "What action should I take?"
+
+Response style:
+- Bullet points
+- Evidence-backed answers
+
+----------------------------------------
+📄 PAGE 6: SAR GENERATOR
+----------------------------------------
+- Dropdown: select case
+- Auto-filled structured form:
+  - User details
+  - Events timeline
+  - Risk score
+  - Evidence
+
+- LLM-generated narrative section:
+  (professional paragraph)
+
+- Button:
+  "Download SAR Report (PDF)"
+
+----------------------------------------
+⚙️ INTERACTION DETAILS
+----------------------------------------
+- Smooth transitions
+- Hover effects on cards
+- Clickable rows
+- Expandable panels
+- Realistic fake data
+
+----------------------------------------
+🚀 IMPORTANT
+----------------------------------------
+- This must feel like a real deployed banking product
+- Avoid flashy UI — prioritize trust and clarity
+- Make it demo-ready for judges
+- Ensure all pages are connected and navigable
